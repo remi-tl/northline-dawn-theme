@@ -1,3 +1,24 @@
+# Northline Dawn Theme
+
+This repo is a Dawn-based Shopify theme customized for a premium basics storefront direction. It is intended to be connected directly to Shopify via `Online Store -> Themes -> Connect from GitHub`.
+
+## What changed in this version
+
+- premium-neutral color system and cart drawer defaults
+- homepage content structured for a premium apparel brand
+- stronger collection, product, and cart defaults for a heavier modern storefront
+- refined placeholder art so the theme looks intentional before real photography is uploaded
+- styling pass to make Dawn feel less generic and more editorial out of the box
+
+## Recommended Shopify setup flow
+
+1. Connect this repo from GitHub in Shopify.
+2. Import your catalog.
+3. Create collections and menus.
+4. Upload real imagery.
+5. Install storefront apps like consent, Klaviyo, reviews, financing, and tracking.
+6. Measure load profile after each install.
+
 # Dawn
 
 [![Build status](https://github.com/shopify/dawn/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Shopify/dawn/actions/workflows/ci.yml?query=branch%3Amain)

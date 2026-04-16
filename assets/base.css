@@ -3595,3 +3595,81 @@ details-disclosure > details {
     transform: translateX(100%) scaleX(0);
   }
 }
+
+/* Northline Studio refinements */
+
+.announcement-bar__message {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 1.05rem;
+}
+
+.header__heading-link,
+.header__menu-item,
+.footer-block__heading {
+  letter-spacing: 0.04em;
+}
+
+.banner__box {
+  max-width: 58rem;
+  padding: 3.2rem;
+}
+
+.banner__heading,
+.rich-text__heading,
+.image-with-text__heading {
+  letter-spacing: -0.04em;
+  line-height: 0.96;
+}
+
+.banner__heading {
+  max-width: 12ch;
+}
+
+.banner__text {
+  max-width: 46rem;
+}
+
+.button,
+.shopify-challenge__button,
+.customer button {
+  min-height: 4.4rem;
+  padding-inline: 2.4rem;
+  letter-spacing: 0.04em;
+}
+
+.card__information {
+  padding-top: 1.6rem;
+}
+
+.card__heading,
+.multicolumn-card__info h3,
+.footer__content-top .newsletter-form__field-wrapper + * {
+  letter-spacing: -0.02em;
+}
+
+.product__title h1,
+.product__title .h1 {
+  letter-spacing: -0.04em;
+}
+
+.product__text.caption-large {
+  color: rgba(var(--color-foreground), 0.72);
+}
+
+.product__accordion summary {
+  border-top: 0.1rem solid rgba(var(--color-foreground), 0.12);
+}
+
+.product__accordion + .product__accordion {
+  margin-top: 0;
+}
+
+.newsletter__wrapper {
+  border-radius: 2.4rem;
+}
+
+.main-collection-banner__title,
+.main-page-title {
+  letter-spacing: -0.04em;
+}
